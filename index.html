@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b12">
+    <meta name="description" content="RedPixel - طراحی دیجیتال فراتر از محدودیت‌ها">
+    <title>RedPixel | Digital Experience</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+<link rel="manifest" href="./manifest.webmanifest">
+
+<meta name="theme-color" content="#080b12">
+
+<meta name="mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<meta name="apple-mobile-web-app-title" content="RedPixel">
+
+</head>
+<body>
+
+    <div class="loader" id="loader">
+        <div class="loader-logo">RED<span>PIXEL</span></div>
+        <div class="loader-line">
+            <div class="loader-progress"></div>
+        </div>
+        <p>INITIALIZING DIGITAL WORLD...</p>
+    </div>
+
+    <div class="noise"></div>
+    <canvas id="particles"></canvas>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="navbar">
+        <a href="#" class="logo">RED<span>PIXEL</span><small>®</small></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="nav-link active">خانه</a>
+            <a href="#about" class="nav-link">درباره ما</a>
+            <a href="#services" class="nav-link">خدمات</a>
+            <a href="#projects" class="nav-link">پروژه‌ها</a>
+            <a href="#contact" class="nav-link">ارتباط</a>
+        </nav>
+
+        <a href="#contact" class="nav-cta magnetic">
+            شروع همکاری <span>↗</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero section" id="home">
+
+            <div class="hero-grid"></div>
+
+            <div class="hero-content reveal">
+                <div class="status">
+                    <span class="status-dot"></span>
+                    SYSTEM ONLINE — 2026
+                </div>
+
+                <p class="hero-eyebrow">WELCOME TO THE FUTURE</p>
+
+                <h1 class="hero-title">
+                    دنیای دیجیتال
+                    <br>
+                    <span class="gradient-text glitch" data-text="از نو ساخته می‌شود">
+                        از نو ساخته می‌شود
+                    </span>
+                </h1>
+
+                <p class="hero-description">
+                    ما فقط وب‌سایت طراحی نمی‌کنیم؛
+                    تجربه‌هایی می‌سازیم که در ذهن باقی می‌مانند.
+                    ترکیبی از خلاقیت، تکنولوژی و حرکت.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary magnetic">
+                        مشاهده پروژه‌ها <span>↗</span>
+                    </a>
+
+                    <a href="#about" class="btn btn-secondary magnetic">
+                        بیشتر بدانید <span>↓</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>03+</strong>
+                        <span>سال تجربه</span>
+                    </div>
+                    <div>
+                        <strong>25+</strong>
+                        <span>پروژه خلاقانه</span>
+                    </div>
+                    <div>
+                        <strong>100%</strong>
+                        <span>خلاقیت</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+                <div class="visual-orbit orbit-three"></div>
+
+                <div class="visual-core">
+                    <div class="core-inner">
+                        <span>R</span>
+                    </div>
+                </div>
+
+                <div class="floating-tag tag-one">
+                    <span class="tag-icon">✦</span>
+                    CREATIVE DESIGN
+                </div>
+
+                <div class="floating-tag tag-two">
+                    <span class="tag-icon">⌘</span>
+                    DIGITAL FUTURE
+                </div>
+
+                <div class="floating-tag tag-three">
+                    <span class="tag-icon">◈</span>
+                    INNOVATION
+                </div>
+
+                <div class="visual-coordinates">
+                    35° 42' 00" N<br>
+                    51° 24' 00" E
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="scroll-indicator"><span></span></div>
+                <span>01 / 04</span>
+            </div>
+
+        </section>
+
+        <!-- MARQUEE -->
+        <section class="marquee">
+            <div class="marquee-track">
+                <span>DESIGN</span><i>✳</i>
+                <span>DEVELOPMENT</span><i>✳</i>
+                <span>CREATIVITY</span><i>✳</i>
+                <span>EXPERIENCE</span><i>✳</i>
+                <span>DESIGN</span><i>✳</i>
+                <span>DEVELOPMENT</span><i>✳</i>
+                <span>CREATIVITY</span><i>✳</i>
+                <span>EXPERIENCE</span><i>✳</i>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+            <div class="section-heading reveal">
+                <span class="section-index">01 — ABOUT US</span>
+                <h2>ما به آینده<br><span class="gradient-text">فکر می‌کنیم.</span></h2>
+            </div>
+
+            <div class="about-content reveal">
+                <div class="about-card">
+                    <div class="card-top">
+                        <span>01 / WHO WE ARE</span>
+                        <span class="neon-symbol">◈</span>
+                    </div>
+                    <h3>فراتر از یک طراحی ساده.</h3>
+                    <p>
+                        RedPixel یک فضای خلاقانه برای ساخت تجربه‌های
+                        دیجیتال مدرن است. جایی که طراحی و تکنولوژی
+                        با هم ترکیب می‌شوند تا چیزی متفاوت خلق کنند.
+                    </p>
+                    <div class="card-decoration">R</div>
+                </div>
+
+                <div class="about-side">
+                    <div class="mini-card">
+                        <span class="mini-icon">✦</span>
+                        <h4>خلاقیت بدون مرز</h4>
+                        <p>ایده‌هایی خارج از چارچوب‌های معمول.</p>
+                    </div>
+                    <div class="mini-card">
+                        <span class="mini-icon">⌘</span>
+                        <h4>تکنولوژی مدرن</h4>
+                        <p>استفاده از ابزارهای روز طراحی و توسعه.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services section" id="services">
+            <div class="section-heading reveal">
+                <span class="section-index">02 — WHAT WE DO</span>
+                <h2>قدرت ما در<br><span class="gradient-text">خلق تفاوت است.</span></h2>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card reveal">
+                    <span class="service-number">01</span>
+                    <div class="service-icon">◈</div>
+                    <h3>طراحی رابط کاربری</h3>
+                    <p>طراحی رابط‌های مدرن، زیبا و کاربرپسند.</p>
+                    <span class="service-arrow">↗</span>
+                </article>
+
+                <article class="service-card reveal">
+                    <span class="service-number">02</span>
+                    <div class="service-icon">⌘</div>
+                    <h3>توسعه وب‌سایت</h3>
+                    <p>تبدیل ایده‌ها به محصولات دیجیتال واقعی.</p>
+                    <span class="service-arrow">↗</span>
+                </article>
+
+                <article class="service-card reveal">
+                    <span class="service-number">03</span>
+                    <div class="service-icon">✳</div>
+                    <h3>موشن دیزاین</h3>
+                    <p>جان بخشیدن به صفحات با حرکت و انیمیشن.</p>
+                    <span class="service-arrow">↗</span>
+                </article>
+
+                <article class="service-card reveal">
+                    <span class="service-number">04</span>
+                    <div class="service-icon">⬡</div>
+                    <h3>هویت بصری</h3>
+                    <p>ساخت شخصیت بصری متمایز برای برندها.</p>
+                    <span class="service-arrow">↗</span>
+                </article>
+            </div>
+        </section>
+
+
+<!-- PROJECTS -->
+<section class="projects section" id="projects">
+
+    <div class="section-heading reveal">
+        <span class="section-index">03 — MY CREATIVE WORKS</span>
+        <h2>
+            پروژه‌هایی که<br>
+            <span class="gradient-text">خلق کرده‌ام.</span>
+        </h2>
+        <p class="projects-intro">
+            هر پروژه یک داستان متفاوت است؛
+            از ایده‌پردازی تا تجربه‌ای واقعی در دنیای دیجیتال.
+        </p>
+    </div>
+
+    <div class="portfolio-top reveal">
+        <span>SELECTED PROJECTS</span>
+        <span>05 / 05 PROJECTS</span>
+    </div>
+
+    <div class="project-grid">
+
+        <!-- NOOR -->
+        <a href="https://amir9382329084-hub.github.io/noor/"
+           target="_blank" rel="noopener noreferrer"
+           class="project-card reveal" data-color="noor">
+
+            <div class="project-image">
+                <span class="project-label">01 / PWA APPLICATION</span>
+
+                <div class="project-logo noor-logo">
+                    <span class="noor-symbol">☾</span>
+                    <strong>NOOR</strong>
+                    <small>مجموعه نور</small>
+                </div>
+
+                <span class="project-open">↗</span>
+                <span class="project-number">01</span>
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <h3>NOOR <span>نور</span></h3>
+                    <p>اپلیکیشن مجموعه مداحی و مدیریت متن‌ها</p>
+                </div>
+                <span class="project-category">PWA / APP</span>
+            </div>
+        </a>
+
+        <!-- TAASIAN -->
+        <a href="https://amir9382329084-hub.github.io/atretasian/"
+           target="_blank" rel="noopener noreferrer"
+           class="project-card reveal" data-color="taasian">
+
+            <div class="project-image">
+                <span class="project-label">02 / E-COMMERCE</span>
+
+                <div class="project-logo taasian-logo">
+                    <span>T</span>
+                    <strong>TAASIAN</strong>
+                    <small>PERFUMERY</small>
+                </div>
+
+                <span class="project-open">↗</span>
+                <span class="project-number">02</span>
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <h3>TAASIAN <span>تاسیان</span></h3>
+                    <p>فروشگاه اینترنتی عطر و ادکلن</p>
+                </div>
+                <span class="project-category">WEB / SHOP</span>
+            </div>
+        </a>
+
+        <!-- NOIR -->
+        <a href="https://amir9382329084-hub.github.io/noir-caffe/"
+           target="_blank" rel="noopener noreferrer"
+           class="project-card reveal" data-color="noir">
+
+            <div class="project-image">
+                <span class="project-label">03 / BRAND WEBSITE</span>
+
+                <div class="project-logo noir-logo">
+                    <strong>NOIR<span>.</span></strong>
+                    <small>MORE THAN COFFEE</small>
+                </div>
+
+                <span class="project-open">↗</span>
+                <span class="project-number">03</span>
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <h3>NOIR CAFÉ</h3>
+                    <p>وب‌سایت معرفی و تجربه دیجیتال کافه</p>
+                </div>
+                <span class="project-category">WEB DESIGN</span>
+            </div>
+        </a>
+
+        <!-- NAKHNEGAR -->
+        <a href="https://amir9382329084-hub.github.io/nakhnegar/"
+           target="_blank" rel="noopener noreferrer"
+           class="project-card reveal" data-color="nakh">
+
+            <div class="project-image">
+                <span class="project-label">04 / PERSONAL PORTFOLIO</span>
+
+                <div class="project-logo nakh-logo">
+                    <span>✂</span>
+                    <strong>NAKHNEGAR</strong>
+                    <small>هنر • طراحی • آموزش</small>
+                </div>
+
+                <span class="project-open">↗</span>
+                <span class="project-number">04</span>
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <h3>NAKHNEGAR <span>عسل</span></h3>
+                    <p>پورتفولیوی طراحی دوخت و آموزش</p>
+                </div>
+                <span class="project-category">PORTFOLIO</span>
+            </div>
+        </a>
+
+        <!-- ROZ -->
+        <a href="https://amir9382329084-hub.github.io/roz/"
+           target="_blank" rel="noopener noreferrer"
+           class="project-card reveal" data-color="roz">
+
+            <div class="project-image">
+                <span class="project-label">05 / CREATIVE PORTFOLIO</span>
+
+                <div class="project-logo roz-logo">
+                    <span>✿</span>
+                    <strong>ROZ</strong>
+                    <small>BLUE ROSE</small>
+                </div>
+
+                <span class="project-open">↗</span>
+                <span class="project-number">05</span>
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <h3>ROZ <span>رز</span></h3>
+                    <p>پورتفولیوی طراحی لباس و خلاقیت</p>
+                </div>
+                <span class="project-category">PORTFOLIO</span>
+            </div>
+        </a>
+
+    </div>
+
+    <div class="portfolio-footer reveal">
+        <span class="portfolio-line"></span>
+        <p>MORE IDEAS. MORE POSSIBILITIES.</p>
+        <span class="portfolio-line"></span>
+    </div>
+
+</section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <div class="contact-box reveal">
+                <span class="section-index">04 — LET'S CONNECT</span>
+                <div class="contact-decoration">✳</div>
+                <h2>آماده‌ای چیزی<br><span class="gradient-text">متفاوت بسازیم؟</span></h2>
+                <p>ایده‌ات را به یک تجربه دیجیتال تبدیل کنیم.</p>
+
+                <a href="mailto:hello@redpixel.com"
+                   class="btn btn-primary magnetic">
+                    شروع یک همکاری <span>↗</span>
+                </a>
+
+                <div class="contact-bottom">
+                    <span>REDPIXEL CREATIVE STUDIO</span>
+                    <span>LET'S CREATE SOMETHING GREAT.</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PROJECT DETAILS MODAL -->
+        <div class="project-modal" id="projectModal" aria-hidden="true">
+            <div class="project-modal-backdrop" data-modal-close></div>
+
+            <section class="project-modal-panel" role="dialog"
+                     aria-modal="true" aria-labelledby="modalTitle"
+                     aria-describedby="modalDescription">
+                <button class="project-modal-close" type="button"
+                        aria-label="بستن پنجره" data-modal-close>×</button>
+
+                <div class="modal-topline">
+                    <span id="modalIndex">PROJECT / 01</span>
+                    <span class="modal-live"><i></i> PROJECT DETAILS</span>
+                </div>
+
+                <div class="modal-brand-mark" id="modalMark">R</div>
+
+                <span class="modal-category" id="modalCategory">WEB PROJECT</span>
+                <h2 id="modalTitle">PROJECT NAME</h2>
+                <p id="modalDescription"></p>
+
+                <div class="modal-divider"></div>
+
+                <div class="modal-meta">
+                    <span>REDPIXEL PORTFOLIO</span>
+                    <span id="modalPersianTitle">پروژه منتخب</span>
+                </div>
+
+                <a class="modal-visit-btn" id="modalVisit"
+                   href="#" target="_blank" rel="noopener noreferrer">
+                    مشاهده وب‌سایت <span>↗</span>
+                </a>
+
+                <span class="modal-corner">RP®</span>
+            </section>
+        </div>
+
+    </main>
+
+    <footer>
+        <a href="#" class="logo">RED<span>PIXEL</span><small>®</small></a>
+        <p>ساخته شده با خلاقیت و کمی دیوانگی.</p>
+        <span>© 2026 ALL RIGHTS RESERVED</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
